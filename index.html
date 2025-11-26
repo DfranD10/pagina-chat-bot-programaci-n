@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FrioLoko Helados</title>
+
+  <link rel="stylesheet" href="chatbot.css">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link  href="pedido.html">
+</head>
+
+<body>
+  <header>
+    <h1>FrioLoko Helados</h1>
+    <p>¡Los helados más locos y deliciosos del verano!</p>
+  </header>
+
+  <nav>
+    <a href="#menu">Menú</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+    <a href="https://www.whatsapp.com" target="_blank">WhatsApp</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Descubrí tu nuevo sabor favorito</h1>
+    <p>Helados artesanales, cremosos y únicos.</p>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="item">
+      <img src="https://imgs.search.brave.com/k9itmhCLmW1l6Pn4WUayGpFSEGfLGa6yJuy2KzkFLdw/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly90b2Rv/aW5mYW50aWwuY29t/L2ltZy9yZWNldGFz/L0hlbGFkbyUyMGRl/JTIwZnJ1dGlsbGFz/LmpwZw" alt="Helado de frutilla">
+      <h3>Frutilla</h3>
+      <p>Clásico y delicioso. Fruta natural.</p>
+     <a href="pedido.html?sabor=Frutilla"><button>Pedir</button></a>
+    </div>
+
+    <div class="item">
+      <img src="https://imgs.search.brave.com/JhngOWRpFuwLas562RSroe5-7k7PQaTi4z_AbaoiJqY/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cmVjZXRhc2RlcmVj/aHVwZXRlLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAxOS8w/Ny9zaHV0dGVyc3Rv/Y2tfMTAxMDI0ODM1/MS5qcGc" alt="Helado de chocolate">
+      <h3>Chocolate</h3>
+      <p>Intenso y cremoso, un clásico irresistible.</p>
+      <a href="pedido.html?sabor=Chocolate"><button>Pedir</button></a>
+    </div>
+
+    <div class="item">
+      <img src="https://imgs.search.brave.com/QaK38tZbWZBF27jlBEPempzSeGHDwdW7O6z2NvsXlh8/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly93d3cu/bWludXRvbmV1cXVl/bi5jb20vdS9mb3Rv/Z3JhZmlhcy9tLzIw/MjMvMTEvMjcvZjY4/NXgzODUtNjM2MDcx/XzY3Mzc2NF81MDUw/LmpwZw" alt="Helado de menta granizada">
+      <h3>Menta Granizada</h3>
+      <p>Refrescante y con chispas de chocolate.</p>
+      <a href="pedido.html?sabor=Menta Granizado"><button>Pedir</button></a>
+    </div>
+
+    <div class="item">
+      <img src="https://imgs.search.brave.com/2Li2KfY6xdL7KZeVWhPa5g5k6lQQJONcw54eAXYBNzU/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Y2xhcmluLmNvbS9p/bWcvMjAxOS8xMC8x/MS9NZEx3SFdtU18z/NjB4MjQwX18xLmpw/Zw" alt="Helado de dulce de leche">
+      <h3>Dulce de Leche</h3>
+      <p>Favorito nacional, con dulce de leche repostero.</p>
+      <a href="pedido.html?sabor=Dulce de leche"><button>Pedir</button></a>
+    </div>
+
+    <div class="item">
+      <img src="https://imgs.search.brave.com/NEe2ywEuoC95IT_ge-5v8OyJitIB7VeE-_3kHOlcIcM/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/LmJvbnZpdmV1ci5j/b20vaGVsYWRvLWRl/LW9yZW8uanBn" alt="Helado de oreo">
+      <h3>Cookies & Cream</h3>
+      <p>Crema americana con galletitas Oreo.</p>
+      <a href="pedido.html?sabor=Cookies & Cream"><button>Pedir</button></a>
+    </div>
+  </section>
+
+ 
+
+  <section id="nosotros" style="padding: 30px; background-color: #f1f1f1; text-align: center;">
+    <h2>Sobre FrioLoko</h2>
+    <p>Podes encontrarnos en calle San Belgrano 2604</p>
+    <p>Somos una heladería artesanal con más de 10 años de experiencia. Usamos ingredientes naturales y mucho amor para cada sabor.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 FrioLoko Helados. Todos los derechos reservados.
+  </footer>
+  <!-- 💬 Chatbot FrioLoko -->
+<div id="chat-button">💬</div>
+
+<div id="chat-container" class="hidden">
+  <div id="chat-header">
+    <span>Chat FrioLoko</span>
+    <button id="close-chat">✖</button>
+  </div>
+  <div id="chat-messages"></div>
+  <div id="chat-input">
+    <input type="text" id="user-input" placeholder="Escribí tu mensaje...">
+    <button id="send-btn">Enviar</button>
+  </div>
+</div>
+
+<script src="chatbot.js"></script>
+
+</body>
+</html>
